@@ -25,4 +25,4 @@ Postgres-Inspector is an MCP used not only to query data from your database, but
 }
 ```
 
-4. Create a .env file in the folder. As a guide, fill in the following fields, such like *DB_HOST*, *DB_PORT*, *DB_USER*, *DB_PASSWORD*, *DB_NAME*, *DB_SSLMODE*
+4. Create a .env file in the folder. As a guide, fill in the following fields, such like **DB_HOST**, **DB_PORT**, **DB_USER**, **DB_PASSWORD**, **DB_NAME**, **DB_SSLMODE**
