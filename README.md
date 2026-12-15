@@ -1,22 +1,26 @@
 # Postgres-Inspector
 
-Postgres-Inspector merupakan MCP yang digunakan bukan hanya dapat isi query dari database anda. Namun, bisa dilakukan dengan export schema dan export .csv untuk isi dari tiap tabel
+Postgres-Inspector is an MCP used not only to query data from your database, but also to export schemas and export the contents of each table as a .csv file.
 
-## How to use MCP
-1. Lakukan Pengunduhan di lokal komputer anda
-2. Install venv terlebih dahulu dan setelah itu jalankan 'pip install -r requirements.txt'
-3. Lakukan integrasi dengan AI Agent Tools anda. Untuk saat ini, dari aku akan berikan tata caranya :
-- Antigravity
-```
+## How to Use the MCP
+
+1. Download it to your local computer.
+
+2. Set up a venv first, then run:
+
+''' pip install -r requirements.txt '''
+
+3. Integrate it with your AI Agent Tools. Here are the instructions for now. for example, I'll used antigravity as a harness tool that i used : 
+
+'''
 {
   "mcpServers": {
     "postgres-inspector": {
-      "args": [ <letak_folder>/server.py"],
-      "command": "<letak_folder>/.venv/bin/python"
+      "args": ["<folder_path>/server.py"],
+      "command": "<folder_path>/.venv/bin/python"
     }
   }
 }
-```
+'''
 
-3. Buatlah .env pada folder. Untuk panduan, anda bisa mengisi pada bagian ini 'DB_HOST', 'DB_PORT'
-'DB_USER', 'DB_PASSWORD', 'DB_NAME', 'DB_SSLMODE'
+4. Create a .env file in the folder. As a guide, fill in the following fields, such like *DB_HOST*, *DB_PORT*, *DB_USER*, *DB_PASSWORD*, *DB_NAME*, *DB_SSLMODE*
